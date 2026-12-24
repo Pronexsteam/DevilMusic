@@ -6,13 +6,13 @@
 
 **Your music on Android. Free, no ads, no account.**
 
-[![Download APK](https://img.shields.io/badge/Android-Download_1.0.1-e8284c?style=for-the-badge&logo=android&logoColor=white&labelColor=161b22)](https://github.com/Pronexsteam/DevilMusic/releases/download/v1.0.1/Devil-Music-1.0.1-android.apk)
+[![Download APK](https://img.shields.io/badge/Android-Download_1.1.0-e8284c?style=for-the-badge&logo=android&logoColor=white&labelColor=161b22)](https://github.com/Pronexsteam/DevilMusic/releases/download/v1.1.0/Devil-Music-1.1.0-android.apk)
 [![Downloads](https://img.shields.io/github/downloads/Pronexsteam/DevilMusic/total?style=for-the-badge&label=downloads&color=e8284c&labelColor=161b22)](https://github.com/Pronexsteam/DevilMusic/releases)
 [![Stars](https://img.shields.io/github/stars/Pronexsteam/DevilMusic?style=for-the-badge&color=e8284c&labelColor=161b22)](https://github.com/Pronexsteam/DevilMusic/stargazers)
 
 Android 8 or newer, 64-bit ARM · English, Russian and Spanish
 
-[What it does](#what-it-does) · [Coming in 1.1](#coming-in-11) · [Install](#install) · [Privacy](#privacy) · [Report a problem](https://github.com/Pronexsteam/DevilMusic/issues/new)
+[What it does](#what-it-does) · [Install](#install) · [Privacy](#privacy) · [Report a problem](https://github.com/Pronexsteam/DevilMusic/issues/new)
 
 </div>
 
@@ -33,9 +33,7 @@ Devil Music opens the YouTube Music catalog and plays it. It is a native app for
 
 ![Home, an artist, the player, lyrics and downloads](docs/screenshots/android-listen.webp)
 
-## Coming in 1.1
-
-The pictures on this page are from 1.1. It is being tested right now and brings:
+## New in 1.1
 
 - **Downloads by link.** YouTube, TikTok, Instagram and many other sites, as a video or only the sound. Share a link to the app or paste it.
 - **Music videos** right in the player, in step with the song.
@@ -50,7 +48,7 @@ The pictures on this page are from 1.1. It is being tested right now and brings:
 
 ## Install
 
-1. Download [Devil-Music-1.0.1-android.apk](https://github.com/Pronexsteam/DevilMusic/releases/download/v1.0.1/Devil-Music-1.0.1-android.apk).
+1. Download [Devil-Music-1.1.0-android.apk](https://github.com/Pronexsteam/DevilMusic/releases/download/v1.1.0/Devil-Music-1.1.0-android.apk).
 2. Open it and let Android install it.
 
 Coming from the old 0.0.18? Install over it and don't uninstall first. Your likes, playlists, history and downloads stay.
